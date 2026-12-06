@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Hoja de Vida - Estudiante</title>
+    <!-- Enlace a SweetAlert2 (necesario para las alertas bonitas) -->
+    <link rel=stylesheet href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+     <link rel="stylesheet" href="estilo.css" />
+      <script src="alertas.js" defer></script>
+    
+</head>
+<body>
+
+<div class="contenedor">
+    
+    <div class="encabezado">
+        <img src="iconos/MAGO.jpeg" alt="Mi Foto" class="foto-perfil" >
+        <h1>María Alejandra Grajales Ocampo</h1>
+        <p>Bachiller Técnica - Especialidad informática  | Apasionada por la Ciencia, tecnología y cultura</p>
+        <button class="btn"  onclick="mostrarContacto()">
+            Contactame
+        </button>
+    </div>
+
+    <div class="contenido">
+        
+        <h2>Sobre Mí</h2>
+        <p>
+            Soy estudiante de cursos y futuramente de una carrera profesional con gran capacidad de aprendizaje, responsabilidad y trabajo en equipo. 
+            Busco mi primera oportunidad para aportar mis conocimientos en sistemas, idiomas y arte y seguir creciendo profesionalmente.
+        </p>
+
+       
+        <h2>Educación</h2>
+        <p><strong>Técnica especialidad en informática con énfasis en sistemas</strong> <a href="#"  onclick="itapp()">- Instituto Técnico Aurelio Patiño Patiño</a> (04/12/2026)</p>
+        <p><strong>Bachiller Académico</strong> <a href="#" onclick="lp()">- Institución Educativa La Paz La Ceja</a>(04/12/2026) </p>
+
+        
+        <h2>Proyectos Académicos</h2>
+        <p><strong> Sistema de asistencia rápida / QR-ASSYS-SYS (Proyecto de clase)</strong></p>
+        <p>Desarrollo de una aplicación completa utilizando HTML, CSS como frontend y PHP como backend además de una base de datos completa.</p>
+        <button class="btn" onclick="verProyecto()">Ver detalles del proyecto</button>
+
+        
+        <h2>Cursos</h2>
+        <p>Siempre me ha apasionado complementar mi formación</p>
+        <button class="btn"  onclick="mostrarCursos()">Mis cursos</button>
+
+
+        <h2>Habilidades</h2>
+        <div class="habilidades">
+             <p>Tengo muchas fortalezas en las que me logro desempeñar.</p>
+            <button class="btn"  onclick="mostrarHabs()">Mis Habilidades</button>
+        </div>
+
+        <h2>Aspiraciones</h2>
+        <div class="aspiraciones">
+             <p>Tengo distintos planes a largo plazo que definirán mi futuro y que los siento parte de mi.</p>
+            <button class="btn"  onclick="mostrarAspi()">Mis Aspiraciones</button>
+            <br><hr>
+            <button class="btn2" onclick="cerrar()">Abandonar sitio</button>
+        </div>
+
+    </div>
+</div>
+
+
+
+</body>
+</html>
