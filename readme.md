@@ -1,0 +1,2 @@
+#  Mi portafolio
+Mi Portafolio u hoja de vida está hecha completamente desde 0, utilice IA en lo mínimo para aprender y manejar css, html y los script Sweet Alert de forma eficiente, intente experimentar mucho con la lógica de Sweet Alert para crear algunos botones interactivos un poco diferentes, y consulte como colocar diseño a las alertas, tal vez tenga algunos errores, pero le hice algunas pruebas para asegurarme de que todo funcionará, personalice mucho cada detalle, espero le agrade, feliz semana, un abrazo.
